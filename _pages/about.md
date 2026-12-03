@@ -15,5 +15,3 @@ Recently, I’ve been thinking about the following questions:
 3. Why is next-token prediction so effective, and how can we improve upon this paradigm?
 
 If you have any thoughts on these, shoot me an email and I am more than happy to chat with you!
-
-[Download my CV (PDF)]({{ "/files/Runyu_Peng_CV.pdf" | relative_url }})
